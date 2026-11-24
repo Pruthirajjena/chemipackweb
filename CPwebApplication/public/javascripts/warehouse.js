@@ -173,25 +173,156 @@ var showinputbox = ()=>{
     }
 }
 var submitWHdata = () =>{
-    var WHdata = {};
-    WHdata.productcatagory=
-    WHdata.productname=
-    WHdata.batchnumber=
-    WHdata.lotnumber=
-    WHdata.resingreda=
-    WHdata.colorantgreda=
-    WHdata.packquantity=
-    WHdata.kgsperpack=
-    WHdata.bucketquantity=
-    WHdata.lablequantity=
-    WHdata.DMForNONDMF=
-    WHdata.unitlocation=
-    WHdata.vendername=
-    WHdata.venderaddress=
-    WHdata.manufacturername=
-    WHdata.Manufactureraddress=
-    WHdata.entrydate=
-    
+    var addWHdata = $("#WHIN-P_category").val();
 
+    const WHdata = {};
+    if(addWHdata === "HDPE"){    
+        WHdata.productcatagory= $("#WHIN-P_category").val();
+        WHdata.productname=$("#WHIN-productname").val();
+        WHdata.batchnumber=$("#WHIN-batchnumber").val();
+        WHdata.lotnumber=$("#WHIN-lotnumber").val();
+        WHdata.resingreda=$("#WHIN-resin").val();
+        WHdata.colorantgreda=$("#WHIN-colorant").val();
+        WHdata.packquantity=$("#WHIN-packquantity").val();
+        WHdata.kgsperpack=$("#WHIN-quantityperpack").val();
+        WHdata.bucketquantity=$("#WHIN-bucket").val();
+        WHdata.lablequantity=$("#WHIN-lable").val();
+        WHdata.DMForNONDMF=$("#WHIN-DMF-NONDMF").val();
+        WHdata.unitlocation=$("#WHIN-unit").val();
+        WHdata.vendername=$("#WHIN-vendername").val();
+        WHdata.venderaddress=$("#WHIN-vender-address").val();
+        WHdata.manufacturername=$("#WHIN-Manufacturername").val();
+        WHdata.Manufactureraddress=$("#WHIN-Manufacturer-address").val();
+        WHdata.entrydate=$("#WHIN-Date").val();
+        
+    } else if(addWHdata === "LDPE"){
+        WHdata.productcatagory= $("#WHIN-P_category").val();
+        WHdata.productname=$("#WHIN-productname").val();
+        WHdata.batchnumber=$("#WHIN-batchnumber").val();
+        WHdata.lotnumber=$("#WHIN-lotnumber").val();
+        WHdata.resingreda=$("#WHIN-resin").val();
+        WHdata.colorantgreda=$("#WHIN-colorant").val();
+        WHdata.packquantity=$("#WHIN-packquantity").val();
+        WHdata.kgsperpack=$("#WHIN-quantityperpack").val();
+        WHdata.bucketquantity=$("#WHIN-bucket").val();
+        WHdata.lablequantity=$("#WHIN-lable").val();
+        WHdata.DMForNONDMF=$("#WHIN-DMF-NONDMF").val();
+        WHdata.unitlocation=$("#WHIN-unit").val();
+        WHdata.vendername=$("#WHIN-vendername").val();
+        WHdata.venderaddress=$("#WHIN-vender-address").val();
+        WHdata.manufacturername=$("#WHIN-Manufacturername").val();
+        WHdata.Manufactureraddress=$("#WHIN-Manufacturer-address").val();
+        WHdata.entrydate=$("#WHIN-Date").val();
+    }else if(addWHdata === "Colorant"){
+        WHdata.productcatagory= $("#WHIN-P_category").val();
+        WHdata.productname=$("#WHIN-productname").val();
+        WHdata.batchnumber=$("#WHIN-batchnumber").val();
+        WHdata.lotnumber=$("#WHIN-lotnumber").val();
+        WHdata.resingreda=$("#WHIN-resin").val();
+        WHdata.colorantgreda=$("#WHIN-colorant").val();
+        WHdata.packquantity=$("#WHIN-packquantity").val();
+        WHdata.kgsperpack=$("#WHIN-quantityperpack").val();
+        WHdata.bucketquantity=$("#WHIN-bucket").val();
+        WHdata.lablequantity=$("#WHIN-lable").val();
+        WHdata.DMForNONDMF=$("#WHIN-DMF-NONDMF").val();
+        WHdata.unitlocation=$("#WHIN-unit").val();
+        WHdata.vendername=$("#WHIN-vendername").val();
+        WHdata.venderaddress=$("#WHIN-vender-address").val();
+        WHdata.manufacturername=$("#WHIN-Manufacturername").val();
+        WHdata.Manufactureraddress=$("#WHIN-Manufacturer-address").val();
+        WHdata.entrydate=$("#WHIN-Date").val();
+    }else if(addWHdata === "PP"){
+        WHdata.productcatagory= $("#WHIN-P_category").val();
+        WHdata.productname=$("#WHIN-productname").val();
+        WHdata.batchnumber=$("#WHIN-batchnumber").val();
+        WHdata.lotnumber=$("#WHIN-lotnumber").val();
+        WHdata.resingreda=$("#WHIN-resin").val();
+        WHdata.colorantgreda=$("#WHIN-colorant").val();
+        WHdata.packquantity=$("#WHIN-packquantity").val();
+        WHdata.kgsperpack=$("#WHIN-quantityperpack").val();
+        WHdata.bucketquantity=$("#WHIN-bucket").val();
+        WHdata.lablequantity=$("#WHIN-lable").val();
+        WHdata.DMForNONDMF=$("#WHIN-DMF-NONDMF").val();
+        WHdata.unitlocation=$("#WHIN-unit").val();
+        WHdata.vendername=$("#WHIN-vendername").val();
+        WHdata.venderaddress=$("#WHIN-vender-address").val();
+        WHdata.manufacturername=$("#WHIN-Manufacturername").val();
+        WHdata.Manufactureraddress=$("#WHIN-Manufacturer-address").val();
+        WHdata.entrydate=$("#WHIN-Date").val();
+    }else if(addWHdata === "LLDPE"){
+        WHdata.productcatagory= $("#WHIN-P_category").val();
+        WHdata.productname=$("#WHIN-productname").val();
+        WHdata.batchnumber=$("#WHIN-batchnumber").val();
+        WHdata.lotnumber=$("#WHIN-lotnumber").val();
+        WHdata.resingreda=$("#WHIN-resin").val();
+        WHdata.colorantgreda=$("#WHIN-colorant").val();
+        WHdata.packquantity=$("#WHIN-packquantity").val();
+        WHdata.kgsperpack=$("#WHIN-quantityperpack").val();
+        WHdata.bucketquantity=$("#WHIN-bucket").val();
+        WHdata.lablequantity=$("#WHIN-lable").val();
+        WHdata.DMForNONDMF=$("#WHIN-DMF-NONDMF").val();
+        WHdata.unitlocation=$("#WHIN-unit").val();
+        WHdata.vendername=$("#WHIN-vendername").val();
+        WHdata.venderaddress=$("#WHIN-vender-address").val();
+        WHdata.manufacturername=$("#WHIN-Manufacturername").val();
+        WHdata.Manufactureraddress=$("#WHIN-Manufacturer-address").val();
+        WHdata.entrydate=$("#WHIN-Date").val();
+    }else if(addWHdata === "PET"){
+        WHdata.productcatagory= $("#WHIN-P_category").val();
+        WHdata.productname=$("#WHIN-productname").val();
+        WHdata.batchnumber=$("#WHIN-batchnumber").val();
+        WHdata.lotnumber=$("#WHIN-lotnumber").val();
+        WHdata.resingreda=$("#WHIN-resin").val();
+        WHdata.colorantgreda=$("#WHIN-colorant").val();
+        WHdata.packquantity=$("#WHIN-packquantity").val();
+        WHdata.kgsperpack=$("#WHIN-quantityperpack").val();
+        WHdata.bucketquantity=$("#WHIN-bucket").val();
+        WHdata.lablequantity=$("#WHIN-lable").val();
+        WHdata.DMForNONDMF=$("#WHIN-DMF-NONDMF").val();
+        WHdata.unitlocation=$("#WHIN-unit").val();
+        WHdata.vendername=$("#WHIN-vendername").val();
+        WHdata.venderaddress=$("#WHIN-vender-address").val();
+        WHdata.manufacturername=$("#WHIN-Manufacturername").val();
+        WHdata.Manufactureraddress=$("#WHIN-Manufacturer-address").val();
+        WHdata.entrydate=$("#WHIN-Date").val();
+    }else if(addWHdata === "Bucket"){
+        WHdata.productcatagory= $("#WHIN-P_category").val();
+        WHdata.productname=$("#WHIN-productname").val();
+        WHdata.batchnumber=$("#WHIN-batchnumber").val();
+        WHdata.lotnumber=$("#WHIN-lotnumber").val();
+        WHdata.resingreda=$("#WHIN-resin").val();
+        WHdata.colorantgreda=$("#WHIN-colorant").val();
+        WHdata.packquantity=$("#WHIN-packquantity").val();
+        WHdata.kgsperpack=$("#WHIN-quantityperpack").val();
+        WHdata.bucketquantity=$("#WHIN-bucket").val();
+        WHdata.lablequantity=$("#WHIN-lable").val();
+        WHdata.DMForNONDMF=$("#WHIN-DMF-NONDMF").val();
+        WHdata.unitlocation=$("#WHIN-unit").val();
+        WHdata.vendername=$("#WHIN-vendername").val();
+        WHdata.venderaddress=$("#WHIN-vender-address").val();
+        WHdata.manufacturername=$("#WHIN-Manufacturername").val();
+        WHdata.Manufactureraddress=$("#WHIN-Manufacturer-address").val();
+        WHdata.entrydate=$("#WHIN-Date").val();
+    }else if(addWHdata === "Lable"){
+        WHdata.productcatagory= $("#WHIN-P_category").val();
+        WHdata.productname=$("#WHIN-productname").val();
+        WHdata.batchnumber=$("#WHIN-batchnumber").val();
+        WHdata.lotnumber=$("#WHIN-lotnumber").val();
+        WHdata.resingreda=$("#WHIN-resin").val();
+        WHdata.colorantgreda=$("#WHIN-colorant").val();
+        WHdata.packquantity=$("#WHIN-packquantity").val();
+        WHdata.kgsperpack=$("#WHIN-quantityperpack").val();
+        WHdata.bucketquantity=$("#WHIN-bucket").val();
+        WHdata.lablequantity=$("#WHIN-lable").val();
+        WHdata.DMForNONDMF=$("#WHIN-DMF-NONDMF").val();
+        WHdata.unitlocation=$("#WHIN-unit").val();
+        WHdata.vendername=$("#WHIN-vendername").val();
+        WHdata.venderaddress=$("#WHIN-vender-address").val();
+        WHdata.manufacturername=$("#WHIN-Manufacturername").val();
+        WHdata.Manufactureraddress=$("#WHIN-Manufacturer-address").val();
+        WHdata.entrydate=$("#WHIN-Date").val();
+    };
 
-}
+        console.log(addWHdata={});
+
+};
