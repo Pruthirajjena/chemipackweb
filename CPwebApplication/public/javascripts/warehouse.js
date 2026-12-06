@@ -68,9 +68,9 @@ var showinputbox = ()=>{
         $("#WHIN-Date-div").css("display", "block");
         $(".btndiv").css("display", "block");
         $("#WHIN-venderanme-div").css("display", "block");
-         $("#WHIN-venderaddress-div").css("display", "block");
-         $("#WHIN-Manufacturer-div").css("display", "block");
-         $("#WHIN-Manufactureraddress-div").css("display", "block");
+        $("#WHIN-venderaddress-div").css("display", "block");
+        $("#WHIN-Manufacturer-div").css("display", "block");
+        $("#WHIN-Manufactureraddress-div").css("display", "block");
     }else if ( a === "LDPE"){
         $("#WHIN-productname-div").css("display", "block");
         $("#WHIN-batchnumber-div").css("display", "block");
@@ -121,6 +121,7 @@ var showinputbox = ()=>{
         $("#WHIN-resin-div").css("display", "none");
         $("#WHIN-lable-div").css("display", "none");
         $("#WHIN-quantityperpack-div").css("display", "none");
+        $("#WHIN-packquantity-div").css("display", "none");
         
         $("#WHIN-DMF-NONDMF-div").css("display", "block");
         $("#WHIN-unit-div").css("display", "block");
@@ -140,9 +141,12 @@ var showinputbox = ()=>{
         $("#WHIN-colorant-div").css("display", "none");
         $("#WHIN-resin-div").css("display", "none");
         $("#WHIN-bucket-div").css("display", "none");
+        $("#WHIN-packquantity-div").css("display", "none");
         $("#WHIN-quantityperpack-div").css("display", "none");
+        $("#WHIN-venderanme-div").css("display", "none");
+        $("#WHIN-venderaddress-div").css("display", "none");
     
-        $("#WHIN-DMF-NONDMF-div").css("display", "block");
+        $("#WHIN-DMF-NONDMF-div").css("display", "none");
         $("#WHIN-unit-div").css("display", "block");
         $("#WHIN-Date-div").css("display", "block");
         $(".btndiv").css("display", "block");
@@ -323,6 +327,12 @@ var submitWHdata = () =>{
         WHdata.entrydate=$("#WHIN-Date").val();
     };
 
-        console.log(addWHdata={});
+        console.log(WHdata);
+        var warehouseURL= '/add/warehouse/data';
+    axios.post(warehouseURL,WHdata).then((result)=>{
+
+    }).catch((err)=>{
+
+    })
 
 };

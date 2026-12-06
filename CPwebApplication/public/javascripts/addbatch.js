@@ -16,7 +16,7 @@ var addbatchdetails =()=>{
     newbatchdetails.Date = $("#Batchdate").val();
 
     console.log(newbatchdetails);
-    getnewbatchURL= '/add/New/batchdata';
+    var getnewbatchURL= '/add/New/batchdata';
     axios.post(getnewbatchURL,newbatchdetails).then((result)=>{
 
     }).catch((err)=>{
